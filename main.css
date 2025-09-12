@@ -176,12 +176,23 @@ body {
 }
 
 .command-line {
-    margin-left: 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.2rem;
+    margin: 0;
+    font-weight: bold;
+    text-align: left;
     display: flex;
     align-items: center;
     gap: 0.3rem;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0.7rem 0;
+    position: relative;
+    border-bottom: none;
+    z-index: 2;
     margin-top: 1.5rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.7rem;
 }
 
 .links {
